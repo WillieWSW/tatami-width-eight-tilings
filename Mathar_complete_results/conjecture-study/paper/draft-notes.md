@@ -1,0 +1,2 @@
+# Manuscript development
+Working result: prove Richard J. Mathar's Conjecture 24 (arXiv:1311.6135, equation 50) on 2 by 3 rectangular hexominoes in a width-eight strip. Write the elementary full-cut argument first. Then treat symmetry classes and counted fourfold vertices via the seven-state matrix. State AI provenance and the limited bibliographic priority assessment separately from the mathematical conclusions. The definitive English manuscript and its source supersede these notes when present.

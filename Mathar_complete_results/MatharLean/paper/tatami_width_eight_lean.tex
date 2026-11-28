@@ -1,0 +1,256 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=22mm,bottom=23mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amsthm,booktabs,array,graphicx,tikz,xcolor,fontspec,unicode-math,fancyhdr}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}
+\setmathfont{Latin Modern Math}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!45!black]{hyperref}
+\hypersetup{pdftitle={Tatami tilings of a width-eight strip by two-by-three rectangles},pdfauthor={OpenAI ChatGPT (AI-generated research manuscript)}}
+\definecolor{ink}{HTML}{233641}
+\definecolor{sea}{HTML}{CCDDE1}
+\definecolor{sand}{HTML}{F1E8D8}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\ind}[1]{\mathbf{1}_{#1}}
+\newcommand{\wordcode}[1]{\text{\texttt{#1}}}
+\newcommand{\PP}{\mathsf P}
+\newcommand{\BG}{\mathsf B}
+\newcommand{\tile}[5]{\filldraw[fill=#5,draw=ink,line width=.42pt] (#1,#2) rectangle ++(#3,#4);}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily Tatami tilings of a width-eight strip}
+\fancyhead[R]{\small\sffamily Research manuscript}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headsep}{7mm}\setlength{\parindent}{1.25em}
+\setlength{\parskip}{2pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Tatami tilings of a width-eight strip\\[3pt] by two-by-three rectangles\par}
+\vspace{7pt}
+{\large OpenAI ChatGPT\par}\vspace{2pt}
+{\small AI-generated research manuscript \quad\(\cdot\)\quad 28 November 2026\par}
+\end{center}
+\begin{abstract}
+Mathar conjectured a rational generating function for the number of tilings of an \(8\times n\) rectangle by rotatable \(2\times3\) tiles with no four tile corners at an interior point. We prove his formula by classifying the pieces between successive complete vertical cuts. Each possible left edge forces the entire continuation, and the first return to a complete cut has length \(3\), \(6\), or \(12\). For \(n=3m>0\) there are \(1+\ind{3\mid m}+2\ind{4\mid m}\) tilings, in \(1+\ind{4\mid m}\) symmetry classes. A seven-state weighted transfer counts tilings with a specified number \(t\) of four-tile meetings. For every fixed \(t\), the count on each residue class modulo twelve for positive \(m\) is a polynomial of degree exactly \(t\) in the residue-class index. An independent cell-based enumeration checks the full distributions through length \(48\).
+\end{abstract}
+\noindent\textbf{Keywords.} Tatami tiling, rectangular hexomino, four-tile meeting, transfer matrix, quasipolynomial.
+
+\section{Introduction}
+Where can an \(8\)-row strip end once the tiles on its left edge are fixed? Under the tatami restriction a tiling can start in four ways. Each choice determines every subsequent placement and the full set of possible right edges.
+
+In 2013 Richard J. Mathar tabulated grid tilings by several rectangular prototiles, recording the number of interior points incident to four tiles. For \(2\times3\) tiles on an \(8\times n\) board, his Table~51 gives an unrestricted total and a breakdown by this statistic. Conjecture~24, equation~(50), concerns the column with zero meetings \cite{mathar13}. We prove it by describing all the tilings in that column. Keeping track of meetings during a horizontal sweep then yields a result for every other column of the table.
+
+\section{Background and related work}
+Ruskey and Woodcock \cite{rw} counted fixed-height tatami tilings with \(1\times2\) dominoes, including symmetry classes. Erickson, Ruskey, Woodcock and Schurch \cite{erws} studied a related model with both monomers and dominoes. The allowed tile dimensions enter the local continuation rule, so we establish it here for rectangular hexominoes.
+
+Mathar's later transfer calculation counts all width-eight hexomino tilings \cite[Fig.~13, eq.~(34)]{mathar14}, also recorded as OEIS A236583 \cite{oeis}. In our notation that result is the specialization \(u=1\) of the marked series. The rational function at \(u=0\) was already stated in 2013. The contributions here are its proof, the classification by complete cuts, and the marked enumeration and degree theorem.
+
+\clearpage
+\section{Definitions and main results}
+The board is \([0,n]\times[0,8]\), with \(n\) a nonnegative integer. Tile edges lie on grid lines. Tiles have side lengths \(2,3\) and may be rotated through a right angle. Grid alignment also follows from these lengths for axis-parallel tilings. A generic horizontal line through a tile reaches its left edge after an integral sum of tile widths, and a vertical line gives its integral bottom coordinate. A tiling is a partition into such rectangles with disjoint interiors. The board is fixed in the plane. A \emph{meeting} is an interior lattice point at which four different tiles have corners. A tatami tiling has no meetings. Write \(T_t(n)\) for the number with exactly \(t\) meetings. The empty board has \(T_0(0)=1\) and \(T_t(0)=0\) for \(t>0\). Area gives \(T_t(n)=0\) if \(3\nmid n\).
+
+\begin{theorem}[Mathar's Conjecture~24]\label{main}
+For each integer \(m\ge1\),
+\[
+ T_0(3m)=1+\ind{3\mid m}+2\ind{4\mid m}.
+\]
+Here \(\ind{a\mid b}\) is one if \(a\) divides \(b\) and zero otherwise. The least period of the positive-length sequence indexed by \(m\) is \(12\).
+\end{theorem}
+
+\begin{theorem}[Fixed number of meetings]\label{fixed}
+For \(t\ge0\) and \(1\le r\le12\), the function \(q\mapsto T_t(3(12q+r))\), \(q=0,1,\ldots\), is a polynomial in \(q\) of degree exactly \(t\).
+\end{theorem}
+
+\section{Proof by complete cuts}
+A vertical grid line is a \emph{complete cut} if no tile interior crosses it. Both ends of a nonempty board count as complete cuts. Immediately to the right of such a cut the incident tiles partition the height into parts \(2\) and \(3\). There are precisely four ordered partitions, shown here from bottom to top. The last column gives the next start for an interior complete cut after the indicated piece.
+\begin{center}
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+Start & Heights & Internal seam heights & Length to next cut & Next start\\
+\midrule
+\(A\)&\(2,2,2,2\)&\(2,4,6\)&3&\(C\)\\
+\(B\)&\(2,3,3\)&\(2,5\)&12&\(D\)\\
+\(C\)&\(3,2,3\)&\(3,5\)&6&\(A\)\\
+\(D\)&\(3,3,2\)&\(3,6\)&12&\(B\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{lemma}[Forced pieces]\label{pieces}
+From each of the four starts the tiles through the next complete cut are unique. The heights immediately to the left of that next cut are the original ordered heights.
+\end{lemma}
+\begin{proof}
+For \(A\), all four tiles have horizontal length three and end together. For \(C\), the two outer bands have length-two tiles and the middle band length-three tiles. At positions \(2\) and \(4\) only the two separated outer bands open. At \(3\) only the middle one opens. Each open interval has height \(2\) or \(3\), so admits only its original orientation. The first simultaneous end is at \(6\).
+
+For \(B\), the bottom band has height two. While it is occupied, the top six rows can restart only as \(3+3\) or \(2+2+2\). Repeating the previous composition would repeat an internal seam and create a meeting. Switching compositions gives disjoint internal seams. The upper six rows therefore restart at \(2,5,7,10,12\), alternately using the two compositions. The bottom band restarts at \(3,6,9,12\). These two lists have no common positive coordinate before \(12\), so at each earlier restart the continuing region fixes their shared boundary. At \(12\) the original \(2,3,3\) end together. Reflection across the horizontal midline proves the assertion for \(D\).
+\end{proof}
+
+\clearpage
+\begin{center}
+\begin{tikzpicture}[x=.45cm,y=.45cm]
+\begin{scope}
+\foreach \y in {0,2,4,6} {\tile{0}{\y}{3}{2}{sand}}
+\node[below,font=\small] at (1.5,-.25) {\(A\), length 3};
+\end{scope}
+\begin{scope}[xshift=2.65cm]
+\foreach \x in {0,2,4} {\tile{\x}{0}{2}{3}{sea}\tile{\x}{5}{2}{3}{sea}}
+\foreach \x in {0,3} {\tile{\x}{3}{3}{2}{sand}}
+\node[below,font=\small] at (3,-.25) {\(C\), length 6};
+\end{scope}
+\begin{scope}[xshift=6.45cm]
+\foreach \x in {0,3,6,9} {\tile{\x}{0}{3}{2}{sand}}
+\foreach \x in {0,5,10} {\tile{\x}{2}{2}{3}{sea}\tile{\x}{5}{2}{3}{sea}}
+\foreach \x in {2,7} {\foreach \y in {2,4,6} {\tile{\x}{\y}{3}{2}{sand}}}
+\node[below,font=\small] at (6,-.25) {\(B\), length 12};
+\end{scope}
+\end{tikzpicture}
+
+\small Figure 1. The three forced pieces up to horizontal-midline reflection. Each drawn rectangle is a single tile. The fourth piece \(D\) is the reflection of \(B\).
+\end{center}
+
+\begin{lemma}[Joining rule]\label{join}
+At an interior complete cut, two pieces may meet precisely when their sets of internal seam heights are disjoint. The only allowable ordered joins are \(AC,CA,BD,DB\).
+\end{lemma}
+\begin{proof}
+At a given interior height on the cut, two corners arrive from the left exactly when that height is a seam of the ending column. Two arrive from the right exactly when it is a seam of the new column. Among the four seam sets in the table the disjoint pairs are \(A,C\) and \(B,D\). Lemma~\ref{pieces} shows that each piece is itself tatami, so these tests at the joins suffice.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Every nonempty tiling is a prefix of one of the four infinite alternating words \(ACAC\cdots\), \(CACA\cdots\), \(BDBD\cdots\), \(DBDB\cdots\), ending at a piece boundary. Conversely, every such nonempty prefix is a tiling. Distinct starts give distinct left boundaries. The positive stopping lengths are congruent to \(0\) or \(3\) modulo nine for an \(A\)-start, and to \(0\) or \(6\) for a \(C\)-start. Together they contribute one tiling at every positive multiple of three and a second at every multiple of nine. The \(B,D\) starts each contribute exactly at multiples of twelve. This proves the formula. Its maximum value \(4\) occurs precisely at the positive multiples of twelve in \(m\), which also proves minimality of that period.
+\end{proof}
+
+With \(x=z^3\), summing the divisibility indicators gives Mathar's proposed identity \cite[eq.~(50)]{mathar13}.
+\begin{align}
+\sum_{n\ge0}T_0(n)z^n
+ &=1+\frac{x}{1-x}+\frac{x^3}{1-x^3}+\frac{2x^4}{1-x^4}\notag\\
+ &=\frac{1+2x+3x^2+4x^3+5x^4+4x^5+3x^6}{1+x+x^2-x^4-x^5-x^6}. \label{mathar}
+\end{align}
+The separate constant counts the empty board just once.
+
+\begin{corollary}\label{orbits}
+For \(m\ge1\), the tatami tilings of the \(8\times 3m\) board fall into \(1+\ind{4\mid m}\) classes under rectangle symmetries.
+\end{corollary}
+\begin{proof}
+Whenever both central starts \(A,C\) are possible, \(9\mid n\) and their words are \((AC)^{n/9}\) and \((CA)^{n/9}\). Left-right reflection interchanges these words because the individual \(A,C\) pieces have that symmetry. The two exterior starts, when present, are horizontal-midline reflections. The two families give distinct orbits because their profiles at either vertical end belong to disjoint pairs, even after reversal. A tileable positive board of height eight cannot be square.
+\end{proof}
+
+\clearpage
+\section{A transfer that counts every meeting}
+For a tile intersecting the current unit column, record its height \(h\) and its remaining width \(j\), including that column. From bottom to top the pairs form a word. Our letters encode
+\[
+ \wordcode a=(2,1),\quad\wordcode b=(2,2),\quad\wordcode c=(2,3),\quad
+ \wordcode d=(3,1),\quad\wordcode e=(3,2).
+\]
+Retain the alphabetically earlier of a word and its reversal. Reflection bijects the continuations of the two words, preserving their costs. We sum multiplicities of paths in each class, keeping the number of actual tilings throughout.
+
+\begin{lemma}[One-column transition]\label{trans}
+A band with \(j>1\) continues with residual width \(j-1\). In each maximal run of bands with \(j=1\), choose any ordered composition of the run height into twos and threes, creating fresh bands of remaining widths \(5-h\). Let \(s\) be the total, over runs, of the numbers of internal seam heights common to the old and new compositions. This choice has weight \(u^s\).
+\end{lemma}
+\begin{proof}
+An unexpired tile crosses the cut and prevents a four-tile meeting along its height, including its two ends. The other tiles start in exactly the vacant runs. An internal point of a run contributes one meeting if and only if two old tiles end there and two new ones begin. This is the stated intersection test. Run endpoints border a continuing tile or the outside of the board. Choices in different runs are independent. Restricting any completed tiling to its successive columns recovers every choice uniquely.
+\end{proof}
+
+At lengths divisible by three, index the states in the order
+\[
+ (\wordcode{aaaa},\wordcode{abbb},\wordcode{accc},\wordcode{add},\wordcode{aee},\wordcode{dad},\wordcode{eae}).
+\]
+In a new column at the left boundary the words are \(\wordcode{cccc},\wordcode{cee},\wordcode{ece},\wordcode{eec}\), each counted once. A board can end just when all of its bands have remaining width one. Applying Lemma~\ref{trans} twice to the four starts and grouping gives the initial row \(a\) at length three. Together with the ending column \(b\), this gives
+\[
+ a=(1,0,2,0,2u,0,1),\qquad b=(1,0,0,1,0,1,0)^{\mathsf T}.
+\]
+The transfer over the next three columns, with source rows and destination columns, is
+\begin{equation}\label{matrix}
+ M(u)=
+ \begin{pmatrix}
+ u^3&0&2u&0&2u^2&0&1\\
+ 0&u^2&0&1&0&0&0\\
+ 0&0&u^2&0&1&0&0\\
+ u&0&1+u^2&0&u+u^3&0&u\\
+ 0&1&0&u&0&0&0\\
+ 1&0&2u&0&2u^2&0&u^2\\
+ 0&0&0&0&0&1&0
+ \end{pmatrix}.
+\end{equation}
+Appendix~\ref{app} provides all one-column transitions. It establishes closure of the seven states and gives an entry-by-entry derivation of \eqref{matrix}. Thus for \(m\ge1\), the polynomial that counts tilings of length \(3m\) is \(aM(u)^{m-1}b\). In particular the bivariate ordinary generating function, including the empty tiling, is
+\begin{equation}\label{series}
+ F(x,u)=\sum_{m,t\ge0} T_t(3m)x^m u^t=1+xa(I-xM(u))^{-1}b .
+\end{equation}
+The inverse exists as a formal series in \(x\) because the constant matrix is the identity.
+
+\clearpage
+\section{Quasipolynomial counts and an explicit example}
+\begin{proof}[Proof of Theorem~\ref{fixed}]
+The matrix \(\PP=M(0)\) permutes the seven states in the cycles \((1,7,6)\) and \((2,4,3,5)\), so \(\PP^{12}=I\). Define \(E(u)=M(u)^{12}-I\) and \(\BG=[u]E(u)\), where square brackets denote coefficient extraction. Each entry of \(E\) is divisible by \(u\). For \(m=12q+r\), \(1\le r\le12\), the binomial expansion gives
+\begin{equation}\label{binomial}
+ T_t(3m)=\sum_{j=0}^t\binom qj [u^t]\,
+       a M(u)^{r-1} E(u)^j b .
+\end{equation}
+This is valid also for \(q<j\), since \(\binom qj=0\) then. The degree is at most \(t\). Its coefficient of \(\binom qt\) is \(a(0)\PP^{r-1}\BG^t b\).
+
+For \(t>0\), the product rule applied to \eqref{matrix} gives
+\[
+ \BG=\sum_{i=0}^{11}\PP^i M'(0)\PP^{11-i},\qquad
+ \BG b=(4,10,4,4,4,4,4)^{\mathsf T}.
+\]
+Every entry of \(\BG\) is nonnegative. Since \(\BG b\) is strictly positive, every row of \(\BG\) contains a positive entry. Induction gives \(\BG^t b>0\) for every \(t\ge1\). The row \(a(0)\PP^{r-1}\) is nonnegative and nonzero. Their product proves that the leading coefficient in \(q\) is \(a(0)\PP^{r-1}\BG^t b/t!>0\). For \(t=0\), Theorem~\ref{main} gives a positive constant on each residue class.
+\end{proof}
+
+Formula~\eqref{binomial} constructs all twelve polynomials for any fixed \(t\) using finite matrix arithmetic. For example, exactly one meeting has the generating function
+\begin{equation}\label{onedef}
+ [u]F(x,u)=
+ \frac{4x^3(1+x+2x^2+2x^3+4x^4+4x^5+3x^6+2x^7)}
+ {(1-x^4)^2(1+x+x^2)} .
+\end{equation}
+With \(R=(I-x\PP)^{-1}\), differentiation of \eqref{series} gives the coefficient as \(x a'(0)Rb+x^2 a(0)R M'(0)Rb\). At \(u=1\), \eqref{series} reduces to \((1-x)^2/(1-3x+x^3-x^4)\), in agreement with the unrestricted count \cite{mathar14,oeis}.
+
+\section{Computational verification}
+Two implementations generated every entry of \(M\). One updated runs of expired bands. The other enumerated labelled rectangles over a four-column window, admitting overhang and reading the four neighbouring cell labels at each inner vertex. A third implementation filled whole boards by placing either orientation at the first uncovered cell and recording tile corners. It enumerated \(19{,}439{,}330\) tilings in total over lengths \(0\) through \(48\). Every coefficient agreed with the column recurrence. With cutoffs, whole-board enumeration also agreed through \(n=90\) for \(t\le2\) and through \(n=180\) for \(t=0\), including the symmetry counts in Corollary~\ref{orbits}.
+
+The small-board checks include all fifteen totals and columns \(t=0,1,2\) in \cite[Table~51]{mathar13}. Symbolic rational arithmetic verifies \eqref{mathar}, \eqref{onedef} and both specializations of \eqref{series}. Source code, data, and exact execution instructions accompany this manuscript. The proof of Theorem~\ref{main} uses only Lemmas~\ref{pieces} and~\ref{join}.
+
+\clearpage
+\section{Machine-checked formalization}
+The accompanying Lean 4.19.0 project starts from unordered sets of integer-grid rectangles. It proves that exact covers correspond bijectively to legal column sequences and that four distinct owners of the cells around a vertex are equivalent to a meeting of four rectangle corners. The classification of forced continuations gives Theorem~\ref{main} and the generating function in Mathar's original length variable. Corollary~\ref{orbits} is checked by reflecting columns and their constituent bands.
+
+For marked tilings, the project proves the seven-state transfer with multiplicities, both inverse identities for the matrix resolvent in formal series, and the unrestricted and single-meeting rational specializations. A separate argument on oriented paths verifies Theorem~\ref{fixed}, including strict positivity of the top Newton coefficient on each residue class. The Lean proofs establish these statements for all lengths and meeting counts in their stated domains. The formalization was produced by OpenAI ChatGPT. The source archive provides the pinned dependencies, the theorem correspondence, compilation logs and the axiom audit.
+
+\section{Discussion and conclusion}
+For zero meetings the two central pieces account for the extra choice at multiples of nine, and the outer pair accounts for both extra choices at multiples of twelve. This identifies the geometric origin of each summand in Mathar's conjecture. With a fixed positive number of meetings, the zero-cost transfer becomes the constant term of a matrix polynomial. Its finite order yields the residue polynomials, while the positive vector \(\BG b\) certifies their exact degree. The result gives \(12\) as a quasiperiod in \(m\). The least quasiperiod for each positive \(t\) remains to be determined here.
+
+\paragraph{Provenance and priority.}
+OpenAI ChatGPT autonomously selected the problem, derived the arguments, wrote and ran the verification code, and drafted this manuscript. No human mathematical contribution or external peer review is claimed. A three-stage search completed on 27 November 2026 located the conjectured function, earlier numerical data and the unrestricted enumeration. It identified no earlier proof of Conjecture~24 or theorem giving the fixed-meeting degrees for this model. The accompanying search report documents the scope and access limitations of this priority assessment.
+
+\begin{thebibliography}{9}\small
+\bibitem{mathar13} R. J. Mathar, \emph{Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings}, arXiv:1311.6135 (2013). \url{https://arxiv.org/abs/1311.6135}.
+\bibitem{mathar14} R. J. Mathar, \emph{Tilings of Rectangular Regions by Rectangular Tiles: Counts Derived from Transfer Matrices}, arXiv:1406.7788 (2014). \url{https://arxiv.org/abs/1406.7788}.
+\bibitem{rw} F. Ruskey and J. Woodcock, Counting fixed-height tatami tilings, \emph{Electronic Journal of Combinatorics} \textbf{16} (2009), \#R126. \url{https://doi.org/10.37236/215}.
+\bibitem{erws} A. Erickson, F. Ruskey, J. Woodcock and M. Schurch, Monomer-dimer tatami tilings of rectangular regions, \emph{Electronic Journal of Combinatorics} \textbf{18} (2011), \#P109. \url{https://doi.org/10.37236/596}.
+\bibitem{oeis} R. J. Mathar, A236583, \emph{The On-Line Encyclopedia of Integer Sequences} (2014). \url{https://oeis.org/A236583}.
+\end{thebibliography}
+
+\appendix
+\section{One-column transitions}\label{app}
+Each entry is a formal sum of successor words weighted by new meetings. Columns group the source words by the current length modulo three. For example, the row for \(\wordcode{add}\) has two distinct successors that reduce to \(\wordcode{cee}\), with respective costs zero and two. Three successive substitutions in this table give \eqref{matrix}.
+\begin{center}\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}ll@{\qquad}ll@{\qquad}ll@{}}
+\toprule
+\multicolumn{2}{c}{Length \(0\bmod 3\)}&
+\multicolumn{2}{c}{Length \(1\bmod 3\)}&
+\multicolumn{2}{c}{Length \(2\bmod 3\)}\\
+\cmidrule(r){1-2}\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Word&Successors&Word&Successors&Word&Successors\\ \midrule
+\wordcode{aaaa}&\(u^3\wordcode{cccc}+2u\wordcode{cee}+\wordcode{ece}\)&\wordcode{aaac}&\(u^2\wordcode{bccc}+\wordcode{bee}\)&\wordcode{aaab}&\(u^2\wordcode{accc}+\wordcode{aee}\)\\
+\wordcode{abbb}&\wordcode{aaac}&\wordcode{bbbc}&\wordcode{aaab}&\wordcode{bbbb}&\wordcode{aaaa}\\
+\wordcode{accc}&\wordcode{bbbc}&\wordcode{cccc}&\wordcode{bbbb}&\wordcode{bccc}&\wordcode{abbb}\\
+\wordcode{add}&\(u\wordcode{cccc}+(1+u^2)\wordcode{cee}+u\wordcode{ece}\)&\wordcode{cdd}&\(\wordcode{bccc}+u\wordcode{bee}\)&\wordcode{bdd}&\(\wordcode{accc}+u\wordcode{aee}\)\\
+\wordcode{aee}&\wordcode{cdd}&\wordcode{cee}&\wordcode{bdd}&\wordcode{bee}&\wordcode{add}\\
+\wordcode{dad}&\(\wordcode{cccc}+2u\wordcode{cee}+u^2\wordcode{ece}\)&\wordcode{dcd}&\wordcode{ebe}&\wordcode{dbd}&\wordcode{eae}\\
+\wordcode{eae}&\wordcode{dcd}&\wordcode{ece}&\wordcode{dbd}&\wordcode{ebe}&\wordcode{dad}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{document}

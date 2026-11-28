@@ -1,0 +1,6 @@
+最新版英文论文和 LaTeX 源文件在 MatharLean/paper。
+原研究阶段的三份中文报告在 conjecture-study/reports。
+Lean 中文验证报告与逐定理对照在 MatharLean/docs。
+全部 Lean 源码、配置、实测日志与公理审计在 MatharLean。
+计算代码、实验数据、候选问题、三轮文献核查与研究过程在 conjecture-study/code、data、records。
+conjecture-study/paper 保留最初论文以便对照。两个目录各自附校验清单。

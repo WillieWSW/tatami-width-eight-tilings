@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "direct_checks": {
+    "direct_full": {
+      "last_length": 48,
+      "cap": null,
+      "complete_tilings_counted": 19439330,
+      "separate_cell_label_checks": 427
+    },
+    "direct_two_defects": {
+      "last_length": 90,
+      "cap": 2,
+      "complete_tilings_counted": 8815,
+      "separate_cell_label_checks": 79
+    },
+    "direct_tatami": {
+      "last_length": 180,
+      "cap": 0,
+      "complete_tilings_counted": 111,
+      "separate_cell_label_checks": 11
+    }
+  },
+  "one_column_rows_read_from_delivered_tex_and_checked": 21,
+  "three_column_matrix_read_from_delivered_tex_and_checked": true,
+  "all_local_three_column_rows_independently_rederived": 7,
+  "unrestricted_oriented_states": 33,
+  "unrestricted_oriented_edges": 53,
+  "extended_fixed_defect_max_length": 900,
+  "extended_fixed_defect_max_t": 6,
+  "published_rows_checked": 15
+}

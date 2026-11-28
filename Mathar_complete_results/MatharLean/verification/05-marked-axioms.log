@@ -1,0 +1,7 @@
+'Mathar.allPathsEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathar.meetingCount_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathar.marked_ways' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathar.highest_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathar.physical_newton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathar.residue_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathar.fixed_meetings' depends on axioms: [propext, Classical.choice, Quot.sound]

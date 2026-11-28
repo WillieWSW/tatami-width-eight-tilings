@@ -1,0 +1,1529 @@
+[
+  {
+    "stage": "1",
+    "id": "dependence",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "\"Ultra Log-Concavity and Real-Rootedness of Dependence Polynomials\" \"Conjecture\" k-independent complement conjecture Xie Xu pdf graphs 2026"
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "turn737689403search1"
+        }
+      ],
+      "n_tokens": 4500
+    },
+    "sources": [
+      {
+        "title": "Ultra Log-Concavity and Real-Rootedness of Dependence Polynomials",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v33i4p9",
+        "ref": "turn400800351search0"
+      },
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials",
+        "url": "https://arxiv.org/abs/2408.09152",
+        "ref": "turn400800351academia12"
+      },
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials - arXiv Combinatorics",
+        "url": "https://arxiv.symmetricfunctions.com/paper/2408.09152v2",
+        "ref": "turn400800351search1"
+      },
+      {
+        "title": "The Electronic Journal of Combinatorics",
+        "url": "https://www.combinatorics.org/",
+        "ref": "turn400800351search2"
+      },
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials - arXiv Combinatorics",
+        "url": "https://arxiv.symmetricfunctions.com/paper/2408.09152v1",
+        "ref": "turn400800351search3"
+      },
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials",
+        "url": "https://www.alphaxiv.org/abs/2408.09152",
+        "ref": "turn400800351search4"
+      },
+      {
+        "title": "Shou-Jun Xu - arXiv Combinatorics",
+        "url": "https://arxiv.symmetricfunctions.com/author/shou-jun-xu",
+        "ref": "turn400800351search5"
+      },
+      {
+        "title": "The Electronic Journal of Combinatorics",
+        "url": "https://www.combinatorics.org/?Type=N009oaHerjf",
+        "ref": "turn400800351search6"
+      },
+      {
+        "title": "Yan-Ting Xie - arXiv Combinatorics",
+        "url": "https://arxiv.symmetricfunctions.com/author/yan-ting-xie",
+        "ref": "turn400800351search7"
+      },
+      {
+        "title": "Ultra Log-Concavity and Real-Rootedness of Dependence Polynomials | The Electronic Journal of Combinatorics",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v33i4p9",
+        "ref": "turn400800351view0"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "enum",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "arxiv 2025 2026 \"we conjecture that the generating function\" enumeration patterns polyominoes compositions rational generating functions conjectures permutations words arrays"
+        }
+      ],
+      "n_tokens": 4800
+    },
+    "sources": [
+      {
+        "title": "Research (Igor Pak Home Page)",
+        "url": "https://www.math.ucla.edu/~pak/papers/research.htm",
+        "ref": "turn623671126search0"
+      },
+      {
+        "title": "au:Prellberg_T in:math - SciRate Search",
+        "url": "https://scirate.com/search?q=au%3APrellberg_T+in%3Amath",
+        "ref": "turn623671126search1"
+      },
+      {
+        "title": "Machina Mathematica",
+        "url": "https://lean.up.railway.app/",
+        "ref": "turn623671126search2"
+      },
+      {
+        "title": "Papers from 2026-03-26 - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/date/2026-03-26",
+        "ref": "turn623671126search3"
+      },
+      {
+        "title": "Search | arXiv e-print repository",
+        "url": "https://accelresearching.com/accel-zinc-picolinate-50mg/?_=%2Fsearch%2F%23nLw79nwZb1b3uPkZUsgpm5M%3D&query=Guttmann%2C+A+J&searchtype=author",
+        "ref": "turn623671126search4"
+      },
+      {
+        "title": "Papers from 2026-11-01 - arXiv Combinatorics",
+        "url": "https://arxiv.symmetricfunctions.com/date/2026-11-01",
+        "ref": "turn623671126search5"
+      },
+      {
+        "title": "au:Guttmann_A in:math-ph - SciRate Search",
+        "url": "https://scirate.com/search?q=au%3AGuttmann_A+in%3Amath-ph",
+        "ref": "turn623671126search6"
+      },
+      {
+        "title": "composition — arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/keyword/composition",
+        "ref": "turn623671126search7"
+      },
+      {
+        "title": "Simone Rinaldi - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/author/simone-rinaldi",
+        "ref": "turn623671126search8"
+      },
+      {
+        "title": "Einar Steingrímsson - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/author/einar-steingrimsson",
+        "ref": "turn623671126search9"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "polyomino",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "site:oeis.org \"Conjecture\" number of tilings rectangular strips conjectured generating function polyomino recurrence dominoes conjectured transform number formula lattice animals irregular tilings exact"
+        }
+      ],
+      "n_tokens": 4000
+    },
+    "sources": [
+      {
+        "title": "A166482 - OEIS",
+        "url": "https://oeis.org/A166482",
+        "ref": "turn187519086search0"
+      },
+      {
+        "title": "A232622 - OEIS",
+        "url": "https://oeis.org/A232622",
+        "ref": "turn187519086search1"
+      },
+      {
+        "title": "A126764 - OEIS",
+        "url": "https://oeis.org/A126764",
+        "ref": "turn187519086search2"
+      },
+      {
+        "title": "A394981 - OEIS",
+        "url": "https://oeis.org/A394981",
+        "ref": "turn187519086search3"
+      },
+      {
+        "title": "A121584 - OEIS",
+        "url": "https://oeis.org/A121584",
+        "ref": "turn187519086search4"
+      },
+      {
+        "title": "A335711 - OEIS",
+        "url": "https://oeis.org/A335711",
+        "ref": "turn187519086search5"
+      },
+      {
+        "title": "A121580 - OEIS",
+        "url": "https://oeis.org/A121580",
+        "ref": "turn187519086search6"
+      },
+      {
+        "title": "A289233 - OEIS",
+        "url": "https://oeis.org/A289233",
+        "ref": "turn187519086search7"
+      },
+      {
+        "title": "A121696 - OEIS",
+        "url": "https://oeis.org/A121696",
+        "ref": "turn187519086search8"
+      },
+      {
+        "title": "A121752 - OEIS",
+        "url": "https://oeis.org/A121752",
+        "ref": "turn187519086search9"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "mathoverflow",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "site:mathoverflow.net \"conjecture\" tilings grid enumeration generating function transfer matrix conjectured formula binomial sums 2024 2025 2026"
+        }
+      ],
+      "n_tokens": 2600
+    },
+    "sources": [
+      {
+        "title": "nt.number theory - in search of a transformation between determinants - MathOverflow",
+        "url": "https://mathoverflow.net/questions/258448/in-search-of-a-transformation-between-determinants?noredirect=1",
+        "ref": "turn878867209search0"
+      },
+      {
+        "title": "nt.number theory - A $q$-analogue of a conjecture (now proved) on odd binomial coefficients - MathOverflow",
+        "url": "https://mathoverflow.net/questions/495838/a-q-analogue-of-a-conjecture-now-proved-on-odd-binomial-coefficients/515507",
+        "ref": "turn878867209search1"
+      },
+      {
+        "title": "nt.number theory - Kasteleyn's formula for domino tilings generalized? - MathOverflow",
+        "url": "https://mathoverflow.net/questions/258386/kasteleyns-formula-for-domino-tilings-generalized/258420",
+        "ref": "turn878867209search2"
+      },
+      {
+        "title": "Trending 'combinatorial-identities' questions - Page 2 - MathOverflow",
+        "url": "https://mathoverflow.net/questions/tagged/combinatorial-identities?page=2&tab=Trending",
+        "ref": "turn878867209search3"
+      },
+      {
+        "title": "Frequent 'binomial-coefficients' Questions - MathOverflow",
+        "url": "https://mathoverflow.net/questions/tagged/binomial-coefficients?tab=Frequent",
+        "ref": "turn878867209search4"
+      },
+      {
+        "title": "reference request - Toroidal alternating sign matrices - MathOverflow",
+        "url": "https://mathoverflow.net/questions/378341/toroidal-alternating-sign-matrices/378425",
+        "ref": "turn878867209search5"
+      },
+      {
+        "title": "co.combinatorics - Important formulas in combinatorics - MathOverflow",
+        "url": "https://mathoverflow.net/questions/214927/important-formulas-in-combinatorics/215112",
+        "ref": "turn878867209search6"
+      },
+      {
+        "title": "Nice Question - Badge - MathOverflow",
+        "url": "https://mathoverflow.net/help/badges/46/nice-question?userid=2807",
+        "ref": "turn878867209search7"
+      },
+      {
+        "title": "co.combinatorics - Important formulas in combinatorics - MathOverflow",
+        "url": "https://mathoverflow.net/a/215167",
+        "ref": "turn878867209search8"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "erdos",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "site:erdosproblems.com powers of 2 distinct subset sums 1 2 4 conjecture Erdős 1 status"
+        }
+      ],
+      "n_tokens": 1600
+    },
+    "sources": [
+      {
+        "title": "Erdős Problems",
+        "url": "https://www.erdosproblems.com/latex/1",
+        "ref": "turn636610255search0"
+      },
+      {
+        "title": "Erdős Problems",
+        "url": "https://www.erdosproblems.com/history/1",
+        "ref": "turn636610255search1"
+      },
+      {
+        "title": "Erdős Problems",
+        "url": "https://www.erdosproblems.com/search_bib/Er81?sources_only=1",
+        "ref": "turn636610255search2"
+      },
+      {
+        "title": "Erdős Problems",
+        "url": "https://www.erdosproblems.com/search_bib/Er92c/open",
+        "ref": "turn636610255search3"
+      },
+      {
+        "title": "1 Discussion Thread | Erdős Problems",
+        "url": "https://www.erdosproblems.com/forum/thread/1",
+        "ref": "turn636610255search4"
+      },
+      {
+        "title": "Erdős Problems",
+        "url": "https://www.erdosproblems.com/prizes/100/open",
+        "ref": "turn636610255search6"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "liang",
+    "command": {
+      "find": [
+        {
+          "ref_id": "https://arxiv.org/html/2408.02782v2",
+          "pattern": "Conjecture"
+        }
+      ],
+      "n_tokens": 5500
+    },
+    "sources": []
+  },
+  {
+    "stage": "1",
+    "id": "xiepdf",
+    "command": {
+      "find": [
+        {
+          "ref_id": "https://arxiv.org/pdf/2408.09152",
+          "pattern": "Conjecture"
+        }
+      ],
+      "n_tokens": 6500
+    },
+    "sources": []
+  },
+  {
+    "stage": "1",
+    "id": "sagpdf",
+    "command": {
+      "find": [
+        {
+          "ref_id": "https://arxiv.org/pdf/2408.02782",
+          "pattern": "Conjecture"
+        }
+      ],
+      "n_tokens": 5000
+    },
+    "sources": [
+      {
+        "title": "Log-concavity and log-convexity via distributive lattices",
+        "url": "https://arxiv.org/pdf/2408.02782",
+        "ref": "turn248505137view0"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "domino1",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "domino tilings 3 x 2n rectangle symmetry inequivalent tilings Burnside symmetry classes formula A232622 recurrence reflection symmetry general rectangles domino tilings Ciucu John 3xn"
+        },
+        {
+          "q": "incongruent domino tilings 3×2n Burnside formula symmetry 3xn inequivalent 3xn domino tilings reflections horizontal 180 rotations symmetry Read"
+        }
+      ],
+      "n_tokens": 6500
+    },
+    "sources": [
+      {
+        "title": "A232622 - OEIS",
+        "url": "https://oeis.org/A232622",
+        "ref": "turn645515412search0"
+      },
+      {
+        "title": "Figure 2. Decomposition of domino tilings of a \\(2\\times n\\) rectangle",
+        "url": "https://pure.unamur.be/ws/portalfiles/portal/82174602/BJPh_6V_model.pdf",
+        "ref": "turn645515412search22"
+      },
+      {
+        "title": "Proposition 6.2. The number of distinct tilings of a 2 × n rectangle with 1 × 2 dominoes is",
+        "url": "https://www.fq.math.ca/Papers1/52-5/proc.pdf",
+        "ref": "turn645515412search23"
+      },
+      {
+        "title": "Institutional Repository - Research Portal",
+        "url": "https://researchportal.unamur.be/files/102472217/2024_deKemmeterJ_these.pdf",
+        "ref": "turn645515412search24"
+      },
+      {
+        "title": "Domino Tiling",
+        "url": "https://m-a.org.uk/resources/Vol-23-No1_Jan_1994_Domino_tiling.pdf",
+        "ref": "turn645515412search25"
+      },
+      {
+        "title": "A227690 - OEIS",
+        "url": "https://oeis.org/A227690/internal",
+        "ref": "turn645515412search1"
+      },
+      {
+        "title": "A Reciprocity Theorem for Domino Tilings",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v8i1r18",
+        "ref": "turn645515412search2"
+      },
+      {
+        "title": "Computing Generating Functions for Rectangular Domino Tilings",
+        "url": "https://www.academia.edu/8159156/Computing_Generating_Functions_for_Rectangular_Domino_Tilings",
+        "ref": "turn645515412search3"
+      },
+      {
+        "title": "A227690 - OEIS",
+        "url": "https://oeis.org/A227690",
+        "ref": "turn645515412search4"
+      },
+      {
+        "title": "Combinatorics",
+        "url": "https://www.math.colostate.edu/~hulpke/lectures/m501/notes.html",
+        "ref": "turn645515412search5"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "xie-new",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "\"dependence polynomials\" ultra log concavity conjecture graphs Xie Xu counterexample proof 2026 dependent set matroid conjecture"
+        }
+      ],
+      "n_tokens": 5000
+    },
+    "sources": [
+      {
+        "title": "Ultra Log-Concavity and Real-Rootedness of Dependence Polynomials",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v33i4p9",
+        "ref": "turn770674395search0"
+      },
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials",
+        "url": "https://arxiv.org/abs/2408.09152",
+        "ref": "turn770674395academia12"
+      },
+      {
+        "title": "Dependence Polynomial",
+        "url": "https://mathworld.wolfram.com/DependencePolynomial.html",
+        "ref": "turn770674395search1"
+      },
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials - arXiv Combinatorics",
+        "url": "https://arxiv.symmetricfunctions.com/paper/2408.09152v1",
+        "ref": "turn770674395search2"
+      },
+      {
+        "title": "Ultra log-concavity for increasing families generated by singletons and pairs",
+        "url": "https://evidencepress.org/releases/dependence-ultra-log-concavity/",
+        "ref": "turn770674395search3"
+      },
+      {
+        "title": "Ultra log-concavity for increasing families generated by singletons and pairs",
+        "url": "https://www.evidencepress.org/releases/dependence-ultra-log-concavity/",
+        "ref": "turn770674395search4"
+      },
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials - arXiv Combinatorics",
+        "url": "https://arxiv.symmetricfunctions.com/paper/2408.09152v2",
+        "ref": "turn770674395search5"
+      },
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials",
+        "url": "https://www.alphaxiv.org/abs/2408.09152",
+        "ref": "turn770674395search6"
+      },
+      {
+        "title": "Ultra log-concavity conjecture for dependence polynomials | MathDB",
+        "url": "https://mathdb.com/p/364392/ultra-log-concavity-conjecture-for-dependence-polynomials",
+        "ref": "turn770674395search7"
+      },
+      {
+        "title": "Additive Augmentation Gaps Do Not Force Log-Concavity",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7434141",
+        "ref": "turn770674395search8"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "domino-alt",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "OEIS tatami tilings non-isomorphic tilings conjectured generating function A068928 3 x n closed forms Mathar symmetry Erickson Ruskey Woodcock A232622 symmetries rectangle dominoes Burnside explicit formula"
+        }
+      ],
+      "n_tokens": 4200
+    },
+    "sources": [
+      {
+        "title": "A068928 - OEIS",
+        "url": "https://oeis.org/A068928",
+        "ref": "turn761944759search0"
+      },
+      {
+        "title": "A232622 - OEIS",
+        "url": "https://oeis.org/A232622",
+        "ref": "turn761944759search1"
+      },
+      {
+        "title": "A068928 - OEIS",
+        "url": "https://rt.http3.lol/index.php?q=aHR0cHM6Ly9vZWlzLm9yZy9BMDY4OTI4",
+        "ref": "turn761944759search2"
+      },
+      {
+        "title": "Counting Fixed-Height Tatami Tilings",
+        "url": "https://webhome.cs.uvic.ca/~ruskey/Publications/Tatami/TatamiDraftSubmitted.pdf",
+        "ref": "turn761944759search12"
+      },
+      {
+        "title": "EJC1.dvi",
+        "url": "https://webhome.cs.uvic.ca/~ruskey/Publications/Tatami/TatamiMonomerDimer.pdf",
+        "ref": "turn761944759search13"
+      },
+      {
+        "title": "Counting fixed-height tatami tilings",
+        "url": "https://webhome.cs.uvic.ca/~ruskey/Publications/Tatami/Tatami.html",
+        "ref": "turn761944759search3"
+      },
+      {
+        "title": "Counting Fixed-Height Tatami Tilings",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v16i1r126",
+        "ref": "turn761944759search4"
+      },
+      {
+        "title": "Counting Fixed-Height Tatami Tilings",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v16i1r126/pdf/",
+        "ref": "turn761944759search14"
+      },
+      {
+        "title": "A192090 - OEIS",
+        "url": "https://oeis.org/A192090",
+        "ref": "turn761944759search5"
+      },
+      {
+        "title": "A068929 - OEIS",
+        "url": "https://oeis.org/A068929",
+        "ref": "turn761944759search6"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "stirlingstatus",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "Liang Sagan Conjecture 8.8 signless Stirling numbers of the first kind fixed k log concave then log convex transition threshold proof first kind columns 2026"
+        },
+        {
+          "q": "Stirling numbers first kind columns log concave log convex transition conjecture Liang Sagan proof single crossover fixed number of cycles 2026 Turán inequalities"
+        }
+      ],
+      "literature_search_query": [
+        {
+          "q": "Liang Sagan conjecture 8.8 log concavity log convexity Stirling numbers first kind fixed k"
+        }
+      ],
+      "n_tokens": 6500
+    },
+    "sources": [
+      {
+        "title": "Log-concavity and log-convexity via distributive lattices",
+        "url": "https://aixiv.openai.com/2408.02782/snippet-971-1005 ; rewritten summary of https://arxiv.org/abs/2408.02782",
+        "ref": "turn922512186academia17"
+      },
+      {
+        "title": "Log-concavity and log-convexity via distributive lattices",
+        "url": "https://aixiv.openai.com/2408.02782/extended-abstract ; rewritten summary of https://arxiv.org/abs/2408.02782",
+        "ref": "turn922512186academia18"
+      },
+      {
+        "title": "Log-concavity and log-convexity via distributive lattices",
+        "url": "https://aixiv.openai.com/2408.02782/snippet-1-8 ; rewritten summary of https://arxiv.org/abs/2408.02782",
+        "ref": "turn922512186academia19"
+      },
+      {
+        "title": "Log-concavity and log-convexity via distributive lattices",
+        "url": "https://aixiv.openai.com/2408.02782/snippet-1-9 ; rewritten summary of https://arxiv.org/abs/2408.02782",
+        "ref": "turn922512186academia20"
+      },
+      {
+        "title": "Log-concavity and log-convexity via distributive lattices",
+        "url": "https://aixiv.openai.com/2408.02782/snippet-1-45 ; rewritten summary of https://arxiv.org/abs/2408.02782",
+        "ref": "turn922512186academia21"
+      },
+      {
+        "title": "Order (2026) 43:21 — Page 31 of 36 — 21",
+        "url": "https://users.math.msu.edu/users/bsagan/Papers/Old/lclc%20-%20pub.pdf",
+        "ref": "turn922512186search29"
+      },
+      {
+        "title": "Log-concavity and log-convexity of Stirling columns, and bottom-heaviness of $q$-Stirling numbers",
+        "url": "https://chinarxiv.org/items/chinaxiv-202609.00184",
+        "ref": "turn922512186search0"
+      },
+      {
+        "title": "Prepublication copy provided to Dr Bruce Sagan. Please give confirmation to AMS by September 21, 2020.",
+        "url": "https://users.math.msu.edu/users/bsagan/Books/Aoc/final.pdf",
+        "ref": "turn922512186search31"
+      },
+      {
+        "title": "Log-concavity and -convexity via  distributive lattices",
+        "url": "https://users.math.msu.edu/group/combinatorics-graph-theory-seminar/sagan.pdf",
+        "ref": "turn922512186search32"
+      },
+      {
+        "title": "Log-Concavity and Log-Convexity via Distributive Lattices",
+        "url": "https://doi.org/10.1007/s11083-026-09735-2",
+        "ref": "turn922512186search1"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "stirlratio",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "ratios of elementary symmetric functions inverse quotient supermodular partial derivatives positive negative e_{k-1}/e_k completely monotone elementary symmetric polynomials ratios inverse concavity coordinate mixed partials positive Rayleigh reciprocal"
+        }
+      ],
+      "n_tokens": 5000
+    },
+    "sources": [
+      {
+        "title": "On some inequalities for elementary symmetric functions",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEA95B27CFDF20C178B9E22711095739/S0004972700013770a.pdf/div-class-title-on-some-inequalities-for-elementary-symmetric-functions-div.pdf",
+        "ref": "turn325149002search12"
+      },
+      {
+        "title": "ISOTROPIC FUNCTIONS REVISITED　　　　　　　　　　　　　　　　　　　　　　　　　11",
+        "url": "https://orca.cardiff.ac.uk/id/eprint/135462/1/Isotropic_functions_revisited_Cardiff.pdf",
+        "ref": "turn325149002search13"
+      },
+      {
+        "title": "An inequality in elementary symmetric functions",
+        "url": "https://www.stats.uwo.ca/faculty/hssendov/Publications/HPCASV.pdf",
+        "ref": "turn325149002search14"
+      },
+      {
+        "title": "CHAPTER 2. NEW MAJORIZATION RESULTS ON H_D STRONGLY CONVEX FUNCTIONS 33",
+        "url": "https://rei.gov.ro/teza-doctorat-document/870252682577c783589-Teza-Lachescu_signed.pdf",
+        "ref": "turn325149002search15"
+      },
+      {
+        "title": "On some inequalities for elementary symmetric functions",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEA95B27CFDF20C178B9E22711095739/S0004972700013770a.pdf/on-some-inequalities-for-elementary-symmetric-functions.pdf",
+        "ref": "turn325149002search16"
+      },
+      {
+        "title": "bauschke1225.dvi",
+        "url": "https://people.orie.cornell.edu/aslewis/publications/01-hyperbolic.pdf",
+        "ref": "turn325149002search17"
+      },
+      {
+        "title": "Schur convexity for the ratios of the Hamy and generalized Hamy symmetric functions",
+        "url": "https://link.springer.com/article/10.1186/1029-242X-2011-131",
+        "ref": "turn325149002search0"
+      },
+      {
+        "title": "Complete monotonicity of log-functions",
+        "url": "https://link.springer.com/article/10.1007/s13324-025-01136-9",
+        "ref": "turn325149002search1"
+      },
+      {
+        "title": "On the geometric flows solving Kählerian inverse σ k equations",
+        "url": "https://www.researchgate.net/publication/265548821_On_the_geometric_flows_solving_Kahlerian_inverse_s_k_equations",
+        "ref": "turn325149002search2"
+      },
+      {
+        "title": "ac.commutative algebra - Positivity of elementary symmetric polynomials under linear fractional transformations - MathOverflow",
+        "url": "https://mathoverflow.net/questions/483903/positivity-of-elementary-symmetric-polynomials-under-linear-fractional-transform?noredirect=1",
+        "ref": "turn325149002search3"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "xiehtml",
+    "command": {
+      "open": [
+        {
+          "ref_id": "https://arxiv.org/html/2408.09152v1"
+        },
+        {
+          "ref_id": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v33i4p9/pdf"
+        }
+      ],
+      "find": [
+        {
+          "ref_id": "https://arxiv.org/html/2408.09152v1",
+          "pattern": "Conjecture"
+        }
+      ],
+      "n_tokens": 5200
+    },
+    "sources": [
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials",
+        "url": "https://arxiv.org/html/2408.09152v1",
+        "ref": "turn700068055view0"
+      },
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials",
+        "url": "https://arxiv.org/html/2408.09152v1",
+        "ref": "turn700068055view2"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "stirloriginal",
+    "command": {
+      "open": [
+        {
+          "ref_id": "https://arxiv.org/abs/2408.02782"
+        },
+        {
+          "ref_id": "https://arxiv.org/pdf/2408.02782v1"
+        }
+      ],
+      "find": [
+        {
+          "ref_id": "https://arxiv.org/pdf/2408.02782v1",
+          "pattern": "signless Stirling"
+        }
+      ],
+      "n_tokens": 4300
+    },
+    "sources": [
+      {
+        "title": "[2408.02782] Log-concavity and log-convexity via distributive lattices",
+        "url": "https://arxiv.org/abs/2408.02782",
+        "ref": "turn701643727view0"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "finalxie",
+    "command": {
+      "find": [
+        {
+          "ref_id": "turn700068055view1",
+          "pattern": "Conjecture 4."
+        },
+        {
+          "ref_id": "turn700068055view1",
+          "pattern": "Conjecture 5."
+        },
+        {
+          "ref_id": "turn700068055view1",
+          "pattern": "l-matroid"
+        }
+      ],
+      "n_tokens": 9500
+    },
+    "sources": []
+  },
+  {
+    "stage": "1",
+    "id": "xiestatus",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "\"Xie\" \"Xu\" \"l-matroid\" counterexample log-concave independence system \"conjecture\" Mason 2026 dependence polynomial counterexamples 2-matroids"
+        },
+        {
+          "q": "\"2-matroid\" \"dependence polynomials\" counterexample Xie Xu log concavity rank sequence weak augmentation pure simplicial complexes almost matroid 2026"
+        }
+      ],
+      "n_tokens": 5700
+    },
+    "sources": [
+      {
+        "title": "Additive Augmentation Gaps Do Not Force Log-Concavity",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7434141",
+        "ref": "turn527246268search0"
+      },
+      {
+        "title": "Real-rooted polynomials: open problems | SymCat",
+        "url": "https://www.symmetricfunctions.com/realRootedOpenProblems.htm",
+        "ref": "turn527246268search1"
+      },
+      {
+        "title": "Ultra log-concavity for increasing families generated by singletons and pairs",
+        "url": "https://www.evidencepress.org/releases/dependence-ultra-log-concavity/",
+        "ref": "turn527246268search2"
+      },
+      {
+        "title": "Matthew H. Y. Xie - arXiv Combinatorics",
+        "url": "https://arxiv.symmetricfunctions.com/author/matthew-h-y-xie",
+        "ref": "turn527246268search3"
+      },
+      {
+        "title": "On Computing of Independence Polynomials of Trees",
+        "url": "https://www.researchgate.net/publication/372298726_On_Computing_of_Independence_Polynomials_of_Trees",
+        "ref": "turn527246268search4"
+      },
+      {
+        "title": "Proceedings of the International Congress of Mathematicians 2026 - Volume 6: Invited Lectures (Sections 12–14) | Log-Concave Polynomials for Matroids and Expansion",
+        "url": "https://epubs.siam.org/doi/full/10.1137/25M1807344",
+        "ref": "turn527246268search5"
+      },
+      {
+        "title": "Matthew H. Y. Xie - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/author/matthew-h-y-xie",
+        "ref": "turn527246268search6"
+      },
+      {
+        "title": "# INVERSE KAZHDAN–LUSZTIG POLYNOMIALS OF MATROIDS UNDER DELETION",
+        "url": "https://jpmather.math.ncsu.edu/documents/iklpmud.pdf",
+        "ref": "turn527246268search24"
+      },
+      {
+        "title": "Papers from 2026-10-12 - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/date/2026-10-12",
+        "ref": "turn527246268search7"
+      },
+      {
+        "title": "Research (Igor Pak Home Page)",
+        "url": "https://math.ucla.edu/~pak/papers/research.htm",
+        "ref": "turn527246268search8"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "stirlch",
+    "command": {
+      "open": [
+        {
+          "ref_id": "https://chinarxiv.org/items/chinaxiv-202609.00184"
+        }
+      ],
+      "system2_search_query": [
+        {
+          "q": "\"Log-concavity and log-convexity of Stirling columns\" proof Liang Sagan author stirling columns threshold proved arxiv 2026"
+        }
+      ],
+      "n_tokens": 4800
+    },
+    "sources": [
+      {
+        "title": "Log-concavity and log-convexity of Stirling columns, and bottom-heaviness of $q$-Stirling numbers",
+        "url": "https://chinarxiv.org/items/chinaxiv-202609.00184",
+        "ref": "turn919460935search0"
+      },
+      {
+        "title": "Log-concavity and log-convexity of Stirling columns, and bottom-heaviness of q-Stirling numbers",
+        "url": "https://www.researchgate.net/publication/414355049_Log-concavity_and_log-convexity_of_Stirling_columns_and_bottom-heaviness_of_q-Stirling_numbers",
+        "ref": "turn919460935search1"
+      },
+      {
+        "title": "Log-concavity and log-convexity via distributive lattices",
+        "url": "https://www.researchgate.net/publication/382913792_Log-concavity_and_log-convexity_via_distributive_lattices",
+        "ref": "turn919460935search2"
+      },
+      {
+        "title": "Effective Poset Inequalities",
+        "url": "https://www.researchgate.net/publication/373341481_Effective_Poset_Inequalities",
+        "ref": "turn919460935search3"
+      },
+      {
+        "title": "Jianxi Mao - arXiv Combinatorics",
+        "url": "https://arxiv.symmetricfunctions.com/author/jianxi-mao",
+        "ref": "turn919460935search4"
+      },
+      {
+        "title": "Jianxi Mao - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/author/jianxi-mao",
+        "ref": "turn919460935search5"
+      },
+      {
+        "title": "Some Positivities in Stirling Arrays with Higher Level",
+        "url": "https://link.springer.com/article/10.1007/s00009-023-02488-x",
+        "ref": "turn919460935search6"
+      },
+      {
+        "title": "log-concave — arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/keyword/log-concave?page=16",
+        "ref": "turn919460935search7"
+      },
+      {
+        "title": "Research history | Solved conjectures",
+        "url": "https://itsdavis.com/solved-conjectures/history/",
+        "ref": "turn919460935search8"
+      },
+      {
+        "title": "Log-concavity and log-convexity of Stirling columns, and bottom-heaviness of q-Stirling numbers | ChinaRxiv",
+        "url": "https://chinarxiv.org/items/chinaxiv-202609.00184",
+        "ref": "turn919460935view0"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "xieex",
+    "command": {
+      "open": [
+        {
+          "ref_id": "turn700068055view0",
+          "lineno": 448
+        },
+        {
+          "ref_id": "turn700068055view0",
+          "lineno": 476
+        }
+      ],
+      "n_tokens": 4300
+    },
+    "sources": [
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials",
+        "url": "https://arxiv.org/html/2408.09152v1",
+        "ref": "turn124209673view0"
+      },
+      {
+        "title": "Ultra log-concavity and real-rootedness of dependence polynomials",
+        "url": "https://arxiv.org/html/2408.09152v1",
+        "ref": "turn124209673view1"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "mathar",
+    "command": {
+      "find": [
+        {
+          "ref_id": "https://arxiv.org/pdf/1311.6135",
+          "pattern": "A232622"
+        },
+        {
+          "ref_id": "https://arxiv.org/pdf/1311.6135",
+          "pattern": "Conjecture"
+        }
+      ],
+      "n_tokens": 6000
+    },
+    "sources": []
+  },
+  {
+    "stage": "1",
+    "id": "domino-related",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "enumeration of domino tilings of rectangles up to symmetries Burnside symmetry classes counting rectangular grids symmetric domino tilings count Conway Mathar 3 by n reflective symmetry John N. E. Lundow perfect matchings Klein four Ciucu Pachter equations tilings"
+        },
+        {
+          "q": "\"incongruent\" domino tilings rectangles \"Mathar\" conjectures 3 4 5 symmetry enumeration reflection rotationally symmetric domino tilings rectangles formula inequivalent Mathar 2026"
+        }
+      ],
+      "n_tokens": 6200
+    },
+    "sources": [
+      {
+        "title": "A232622 - OEIS",
+        "url": "https://oeis.org/A232622",
+        "ref": "turn273353872search0"
+      },
+      {
+        "title": "A068928 - OEIS",
+        "url": "https://oeis.org/A068928",
+        "ref": "turn273353872search1"
+      },
+      {
+        "title": "A068921 - OEIS",
+        "url": "https://oeis.org/A068921",
+        "ref": "turn273353872search2"
+      },
+      {
+        "title": "ENUMERATING DISTINCT CHESSBOARD TILINGS",
+        "url": "https://people.csail.mit.edu/ddeford/DeFord_Enumerating_Distinct.pdf",
+        "ref": "turn273353872search23"
+      },
+      {
+        "title": "A068930 - OEIS",
+        "url": "https://oeis.org/A068930",
+        "ref": "turn273353872search3"
+      },
+      {
+        "title": "A068928 - OEIS",
+        "url": "https://rt.http3.lol/index.php?q=aHR0cHM6Ly9vZWlzLm9yZy9BMDY4OTI4",
+        "ref": "turn273353872search4"
+      },
+      {
+        "title": "A068929 - OEIS",
+        "url": "https://oeis.org/A068929",
+        "ref": "turn273353872search5"
+      },
+      {
+        "title": "A068923 - OEIS",
+        "url": "https://oeis.org/A068923",
+        "ref": "turn273353872search6"
+      },
+      {
+        "title": "A068927 - OEIS",
+        "url": "https://oeis.org/A068927",
+        "ref": "turn273353872search7"
+      },
+      {
+        "title": "A068927 - OEIS",
+        "url": "https://rt.http3.lol/index.php?q=aHR0cHM6Ly9vZWlzLm9yZy9BMDY4OTI3",
+        "ref": "turn273353872search8"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "oeis-alt2",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "site:oeis.org \"conjectured\" generating function strip tilings Hamiltonian cycles spanning trees grid nonattacking kings maximal independent sets sequences cylinder square grid recurrence conjecture"
+        }
+      ],
+      "n_tokens": 3900
+    },
+    "sources": [
+      {
+        "title": "A189281 - OEIS",
+        "url": "https://oeis.org/A189281",
+        "ref": "turn569599926search0"
+      },
+      {
+        "title": "OEIS A005045",
+        "url": "https://oeis.org/A005045/a005045.pdf",
+        "ref": "turn569599926search12"
+      },
+      {
+        "title": "# OEIS A005045",
+        "url": "https://oeis.org/A005045/a005045.pdf?b%27%27=",
+        "ref": "turn569599926search13"
+      },
+      {
+        "title": "A232622 - OEIS",
+        "url": "https://oeis.org/A232622",
+        "ref": "turn569599926search1"
+      },
+      {
+        "title": "A189281 - OEIS",
+        "url": "https://oeis.org/A189281/internal",
+        "ref": "turn569599926search2"
+      },
+      {
+        "title": "A265035 - OEIS",
+        "url": "https://oeis.org/A265035",
+        "ref": "turn569599926search3"
+      },
+      {
+        "title": "Dartmouth College",
+        "url": "https://oeis.org/A328078/a328078_6.pdf",
+        "ref": "turn569599926search14"
+      },
+      {
+        "title": "# Proof of a conjecture stated in A258902",
+        "url": "https://oeis.org/A258902/a258902.pdf",
+        "ref": "turn569599926search15"
+      },
+      {
+        "title": "A110128 - OEIS",
+        "url": "https://oeis.org/A110128",
+        "ref": "turn569599926search4"
+      },
+      {
+        "title": "Theorem. If d = p, then",
+        "url": "https://oeis.org/A002722/a002722.pdf?b%27%27=",
+        "ref": "turn569599926search16"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "recent-struct",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "2025 2026 combinatorics paper \"we conjecture\" maximal independent sets grid graphs maximal induced matchings domination broadcast number paths toroidal grids formulas 2025 arxiv conjecture sequence strip graph enumeration general n"
+        }
+      ],
+      "n_tokens": 4000
+    },
+    "sources": [
+      {
+        "title": "Papers from 2026-08-19 - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/date/2026-08-19",
+        "ref": "turn923382681search0"
+      },
+      {
+        "title": "Papers from 2026-09-24 - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/date/2026-09-24",
+        "ref": "turn923382681search1"
+      },
+      {
+        "title": "Papers from 2026-07-31 - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/date/2026-07-31",
+        "ref": "turn923382681search2"
+      },
+      {
+        "title": "The maximum number of connected sets",
+        "url": "https://backoffice.biblio.ugent.be/download/01JX2G6ASWTTEB9GFGK6D20HRY/01JX2G88SZZ8SQGXB6DR6J7E85",
+        "ref": "turn923382681search12"
+      },
+      {
+        "title": "Augmenting graphs to partition their vertices into a total dominating set and an independent dominating set",
+        "url": "https://opuscula.agh.edu.pl/vol45/2/art/opuscula_math_4510.pdf",
+        "ref": "turn923382681search13"
+      },
+      {
+        "title": "Papers from 2026-07-26 - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/date/2026-07-26",
+        "ref": "turn923382681search3"
+      },
+      {
+        "title": "Papers from 2026-04-21 - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/date/2026-04-21",
+        "ref": "turn923382681search4"
+      },
+      {
+        "title": "Papers from 2026-11-15 - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/date/2026-11-15",
+        "ref": "turn923382681search5"
+      },
+      {
+        "title": "Papers from 2026-11-17 - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/date/2026-11-17",
+        "ref": "turn923382681search6"
+      },
+      {
+        "title": "Papers from 2026-09-19 - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/date/2026-09-19",
+        "ref": "turn923382681search7"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "mathar-2x3",
+    "command": {
+      "open": [
+        {
+          "ref_id": "turn226792238view1",
+          "lineno": 1587
+        },
+        {
+          "ref_id": "turn226792238view1",
+          "lineno": 1670
+        },
+        {
+          "ref_id": "turn226792238view1",
+          "lineno": 1880
+        },
+        {
+          "ref_id": "turn226792238view1",
+          "lineno": 2110
+        }
+      ],
+      "n_tokens": 9500
+    },
+    "sources": []
+  },
+  {
+    "stage": "1",
+    "id": "mathar-early",
+    "command": {
+      "open": [
+        {
+          "ref_id": "turn226792238view1",
+          "lineno": 55
+        },
+        {
+          "ref_id": "turn226792238view1",
+          "lineno": 115
+        },
+        {
+          "ref_id": "turn226792238view1",
+          "lineno": 440
+        },
+        {
+          "ref_id": "turn226792238view1",
+          "lineno": 843
+        }
+      ],
+      "n_tokens": 6800
+    },
+    "sources": []
+  },
+  {
+    "stage": "1",
+    "id": "mathar-status",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "Richard J Mathar conjectures Paving rectangular regions with rectangular tiles tatami non-tatami proofs conjectures solutions 2x3 tilings generating function Mathar (Conjecture) four tiles meet crack tatami 2026 2025 Mathar 1311.6135"
+        },
+        {
+          "q": "\"Mathar\" \"Conjecture\" rectangular tiles tatami 2 × 3 tiles generating function incongruent tilings N fault points four corners Mathar rectangles 5 times n triomino symmetries"
+        }
+      ],
+      "n_tokens": 6600
+    },
+    "sources": [
+      {
+        "title": "Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://arxiv.org/abs/1311.6135",
+        "ref": "turn661842240academia23"
+      },
+      {
+        "title": "A232622 - OEIS",
+        "url": "https://oeis.org/A232622",
+        "ref": "turn661842240search0"
+      },
+      {
+        "title": "TILINGS OF RECTANGULAR REGIONS BY RECTANGULAR",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=2599145e600a23a940d4aba6629dab03b69ac55c&repid=rep1&type=pdf",
+        "ref": "turn661842240search25"
+      },
+      {
+        "title": "A068923 - OEIS",
+        "url": "https://oeis.org/A068923",
+        "ref": "turn661842240search1"
+      },
+      {
+        "title": "A068928 - OEIS",
+        "url": "https://oeis.org/A068928",
+        "ref": "turn661842240search2"
+      },
+      {
+        "title": "A068927 - OEIS",
+        "url": "https://oeis.org/A068927",
+        "ref": "turn661842240search3"
+      },
+      {
+        "title": "Richard J. Mathar - arXiv Combinatorics",
+        "url": "https://www.arxiv.symmetricfunctions.com/author/richard-j-mathar",
+        "ref": "turn661842240search4"
+      },
+      {
+        "title": "A068922 - OEIS",
+        "url": "https://oeis.org/A068922",
+        "ref": "turn661842240search5"
+      },
+      {
+        "title": "A049086 - OEIS",
+        "url": "https://oeis.org/A049086",
+        "ref": "turn661842240search6"
+      },
+      {
+        "title": "A068930 - OEIS",
+        "url": "https://oeis.org/A068930",
+        "ref": "turn661842240search7"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "mathar_latest",
+    "command": {
+      "open": [
+        {
+          "ref_id": "https://arxiv.org/abs/2404.18806"
+        },
+        {
+          "ref_id": "https://arxiv.org/abs/1311.6135"
+        }
+      ],
+      "n_tokens": 4200
+    },
+    "sources": [
+      {
+        "title": "[1311.6135] Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://arxiv.org/abs/1311.6135",
+        "ref": "turn264209715view1"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "mathar8-remaining",
+    "command": {
+      "open": [
+        {
+          "ref_id": "turn226792238view1",
+          "lineno": 1776
+        },
+        {
+          "ref_id": "turn226792238view1",
+          "lineno": 1817
+        },
+        {
+          "ref_id": "turn226792238view1",
+          "lineno": 1521
+        }
+      ],
+      "n_tokens": 5800
+    },
+    "sources": []
+  },
+  {
+    "stage": "1",
+    "id": "exact24",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "\"tatami\" \"2 × 3\" \"Mathar\" tatami tilings 8 by n rectangle Conjecture 24 tatami tilings 8 width 2x3 rectangle generating function proof"
+        },
+        {
+          "q": "\"tatami\" \"2x3\" rectangle tiles tilings width 8 hexomino tiling no four tiles meet 8 by n sequence 1 1 2 3 1 2 1 3 Mathar conjecture proof 8 by n"
+        }
+      ],
+      "n_tokens": 5000
+    },
+    "sources": [
+      {
+        "title": "A068927 - OEIS",
+        "url": "https://oeis.org/A068927",
+        "ref": "turn489418524search0"
+      },
+      {
+        "title": "A272473 - OEIS",
+        "url": "https://oeis.org/A272473",
+        "ref": "turn489418524search1"
+      },
+      {
+        "title": "A068923 - OEIS",
+        "url": "https://oeis.org/A068923",
+        "ref": "turn489418524search2"
+      },
+      {
+        "title": "A226302 - OEIS",
+        "url": "https://oeis.org/A226302",
+        "ref": "turn489418524search3"
+      },
+      {
+        "title": "A272474 - OEIS",
+        "url": "https://oeis.org/A272474",
+        "ref": "turn489418524search4"
+      },
+      {
+        "title": "A068924 - OEIS",
+        "url": "https://oeis.org/A068924",
+        "ref": "turn489418524search5"
+      },
+      {
+        "title": "A068929 - OEIS",
+        "url": "https://oeis.org/A068929",
+        "ref": "turn489418524search6"
+      },
+      {
+        "title": "A068925 - OEIS",
+        "url": "https://oeis.org/A068925",
+        "ref": "turn489418524search7"
+      },
+      {
+        "title": "A068927 - OEIS",
+        "url": "https://rt.http3.lol/index.php?q=aHR0cHM6Ly9vZWlzLm9yZy9BMDY4OTI3",
+        "ref": "turn489418524search8"
+      },
+      {
+        "title": "A068930 - OEIS",
+        "url": "https://oeis.org/A068930",
+        "ref": "turn489418524search9"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "papers24",
+    "command": {
+      "literature_search_query": [
+        {
+          "q": "rectangular tatami tilings with 2 x 3 tiles width 8 no four tiles meet Mathar Conjecture 24 defect number generating function tatami and non-tatami"
+        }
+      ],
+      "n_tokens": 4500
+    },
+    "sources": [
+      {
+        "title": "Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://aixiv.openai.com/1311.6135/snippet-666-745 ; rewritten summary of https://arxiv.org/abs/1311.6135",
+        "ref": "turn520029525academia0"
+      },
+      {
+        "title": "Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://aixiv.openai.com/1311.6135/snippet-1414-1441 ; rewritten summary of https://arxiv.org/abs/1311.6135",
+        "ref": "turn520029525academia1"
+      },
+      {
+        "title": "Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://aixiv.openai.com/1311.6135/extended-abstract ; rewritten summary of https://arxiv.org/abs/1311.6135",
+        "ref": "turn520029525academia2"
+      },
+      {
+        "title": "Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://aixiv.openai.com/1311.6135/snippet-994-1062 ; rewritten summary of https://arxiv.org/abs/1311.6135",
+        "ref": "turn520029525academia3"
+      },
+      {
+        "title": "Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://aixiv.openai.com/1311.6135/snippet-353-451 ; rewritten summary of https://arxiv.org/abs/1311.6135",
+        "ref": "turn520029525academia4"
+      },
+      {
+        "title": "Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://aixiv.openai.com/1311.6135/snippet-1114-1143 ; rewritten summary of https://arxiv.org/abs/1311.6135",
+        "ref": "turn520029525academia5"
+      },
+      {
+        "title": "Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://aixiv.openai.com/1311.6135/snippet-1643-1649 ; rewritten summary of https://arxiv.org/abs/1311.6135",
+        "ref": "turn520029525academia6"
+      },
+      {
+        "title": "Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://aixiv.openai.com/1311.6135/snippet-904-936 ; rewritten summary of https://arxiv.org/abs/1311.6135",
+        "ref": "turn520029525academia7"
+      },
+      {
+        "title": "Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://aixiv.openai.com/1311.6135/snippet-611-645 ; rewritten summary of https://arxiv.org/abs/1311.6135",
+        "ref": "turn520029525academia8"
+      },
+      {
+        "title": "Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings",
+        "url": "https://aixiv.openai.com/1311.6135/snippet-116-144 ; rewritten summary of https://arxiv.org/abs/1311.6135",
+        "ref": "turn520029525academia9"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "mathar2014",
+    "command": {
+      "open": [
+        {
+          "ref_id": "https://arxiv.org/abs/1406.7788"
+        }
+      ],
+      "find": [
+        {
+          "ref_id": "https://arxiv.org/pdf/1406.7788",
+          "pattern": "Tatami"
+        },
+        {
+          "ref_id": "https://arxiv.org/pdf/1406.7788",
+          "pattern": "2 × 3"
+        }
+      ],
+      "n_tokens": 5800
+    },
+    "sources": [
+      {
+        "title": "[1406.7788] Tilings of Rectangular Regions by Rectangular Tiles: Counts Derived from Transfer Matrices",
+        "url": "https://arxiv.org/abs/1406.7788",
+        "ref": "turn787874201view0"
+      }
+    ]
+  },
+  {
+    "stage": "1",
+    "id": "generalmat",
+    "command": {
+      "system2_search_query": [
+        {
+          "q": "tatami tilings rectangular tiles 2x3 2 by 3 bricks no four corners meet enumerating tatami mats dimers trimers rectangles 8xn tiling no four corners same point rectangular hexominoes generating function examples studies"
+        }
+      ],
+      "n_tokens": 5000
+    },
+    "sources": [
+      {
+        "title": "Monomer-Dimer Tatami Tilings of Rectangular Regions",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v18i1p109",
+        "ref": "turn167171242search0"
+      },
+      {
+        "title": "# Monomer-dimer tatami tilings of rectangular regions",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v18i1p109/pdf",
+        "ref": "turn167171242search12"
+      },
+      {
+        "title": "Counting fixed-height tatami tilings",
+        "url": "https://webhome.cs.uvic.ca/~ruskey/Publications/Tatami/Tatami.html",
+        "ref": "turn167171242search1"
+      },
+      {
+        "title": "Monomer-dimer tatami tilings of rectangular regions",
+        "url": "https://www.combinatorics.org/Volume_18/PDF/v18i1p109.pdf",
+        "ref": "turn167171242search13"
+      },
+      {
+        "title": "Counting Fixed-Height Tatami Tilings",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v16i1r126",
+        "ref": "turn167171242search2"
+      },
+      {
+        "title": "Counting Fixed-Height Tatami Tilings",
+        "url": "https://webhome.cs.uvic.ca/~ruskey/Publications/Tatami/TatamiDraftSubmitted.pdf",
+        "ref": "turn167171242search14"
+      },
+      {
+        "title": "Counting Fixed-Height Tatami Tilings",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v16i1r126/pdf/",
+        "ref": "turn167171242search15"
+      },
+      {
+        "title": "EJC1.dvi",
+        "url": "https://webhome.cs.uvic.ca/~ruskey/Publications/Tatami/TatamiMonomerDimer.pdf",
+        "ref": "turn167171242search16"
+      },
+      {
+        "title": "FRANK RUSKEY, University of Victoria",
+        "url": "https://www2.cms.math.ca/Reunions/hiver10/abs/pdf/dm-fr.pdf",
+        "ref": "turn167171242search17"
+      },
+      {
+        "title": "Auspicious Tatami Mat Arrangements",
+        "url": "https://webhome.cs.uvic.ca/~ruskey/Publications/Tatami/TatamiMonomer.html",
+        "ref": "turn167171242search3"
+      }
+    ]
+  }
+]

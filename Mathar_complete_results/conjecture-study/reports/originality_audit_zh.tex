@@ -1,0 +1,33 @@
+\input{zh-preamble}
+\newcommand{\reportname}{原创性核查报告}
+\begin{document}
+\setlength{\emergencystretch}{4em}
+\reporttitle{原创性核查报告}{Mathar 第 24 号猜想及固定交点数推广　｜　2026 年 11 月 27 日}
+\section{判断}
+Mathar 在 2013 年明确给出了猜想的生成函数，并计算了板长 3 至 45 的可铺长度。其 2014 年论文证明了相同棋盘上允许任意数量交点的总铺法公式。三轮公开检索未定位到第 24 号猜想的既有证明，也未找到本文给出的固定交点数精确次数定理。现有证据支持将本文表述为该公开猜想的一份独立证明。全球首证的优先权仍待学术共同体核对。\src{https://arxiv.org/pdf/1311.6135\#page=34}{2013 年原式}　\src{https://arxiv.org/pdf/1406.7788\#page=12}{2014 年公式（34）}
+
+\section{第一轮　先核出处，再确定研究对象}
+\textbf{原问题。} Richard J. Mathar 于 2013 年 11 月 24 日提交 arXiv:1311.6135。原文第 34 页、表 51 下的 Conjecture 24 / (50) 针对 \(8\times n\) 棋盘、可旋转的 \(2\times3\) 砖、固定棋盘计数、零个四砖交点。另有表 58 计算对称类。原式的变量是实际板长 \(n\)，本文将 \(x=z^3\) 代入以压缩零系数。\src{https://arxiv.org/abs/1311.6135}{原始条目和版本日期}
+
+\textbf{排除已有解的候选。} 第一类无符号 Stirling 数固定列的对数凹凸切换出自 Liang 与 Sagan，修订版猜想 8.8。Shi-Mei Ma 的 2026 年 9 月预印本已陈述对更大一族的证明。Xie 与 Xu 的预印本猜想 4.8 涉及加性增广条件，Alex Chengyu Li 已给出一个 13 元反例。OEIS A166482 中关于 \(L\) 形四连方的铺法解释也已有 Bělohoubek 与 Slavík 的证明。这三题均在筛选阶段退出。\src{https://chinarxiv.org/items/chinaxiv-202609.00184}{Ma 预印本}　\src{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7434141}{Li 预印本}　\src{https://oeis.org/A166482}{OEIS 查证记录}
+
+\textbf{保留或缩小选择。} 埃尔德什第 1 题最初因渐近难度搁置，随后查到 2026 年 9 月的公开证伪记录，遂排除。另一个备选是 Mathar 猜想 6（OEIS A232622），它要求合并棋盘对称性。宽 8 的无交点问题有清晰的原始公式，而且可用几何推导和独立程序双重检验，因而成为研究对象。\src{https://github.com/tadamcz/erdos1}{第 1 题证伪材料}　\src{https://mathworld.wolfram.com/ErdosDistinctSubsetSumsProblem.html}{MathWorld 状态记录}　\src{https://oeis.org/A232622}{OEIS A232622}
+
+\section{第二轮　沿实际证明路线寻找等价结果}
+针对完整切线、边界状态和长度为 9 或 12 的循环，检索 \enit{tatami hexominoes}、\enit{four-way junctions}、\enit{no four corners meet}、\enit{fixed-height transfer matrix}、\enit{rectangular tiles} 复查。另以 \(8\times3m\)、前三项，以及压缩长度的十二项正周期检索。能直接匹配板和砖的是 Mathar 2014 及 OEIS A236583。逐项比对发现，它们计入所有交点的情形。例如板长 6 的总数是 4，原猜想的零交点数为 1。\src{https://oeis.org/A236583}{OEIS A236583}
+
+\clearpage
+\reporttitle{最接近的前作与查重范围}{逐项判断现有结果能否推出本文的定理}
+\textbf{同一限制，不同砖形。} Ruskey 与 Woodcock 的固定高度定理针对 \(1\times2\) 多米诺。Erickson 等人的结构定理允许 \(1\times1\) 和 \(1\times2\) 两种砖。给这些砖统一缩放不能同时把两种方向都变为 \(2\times3\)。两篇文献的定理都不能直接代入本题。\src{https://doi.org/10.37236/215}{Ruskey 与 Woodcock，2009}　\src{https://doi.org/10.37236/596}{Erickson 等，2011}
+
+\textbf{相同或近似用语，不同统计量。} Mathar 的 2024 年论文研究不共边的多米诺摆放。Aggarwal 与 Ram 针对 \(1\times k\) 直条，2026 年的后续论文也以直条为对象。完整切线和转移矩阵本身都是已有方法。本文对优先权的判断集中于宽 8 的强迫分块、带交点权重的专门矩阵以及固定交点数的计数结果。\src{https://arxiv.org/abs/2404.18806}{Mathar，2024}　\src{https://arxiv.org/abs/2206.04437}{Aggarwal 与 Ram，2022}　\src{https://arxiv.org/abs/2604.21852}{Aggarwal 等，2026}
+\section{第三轮　以证明和结论反向检索}
+\textbf{按结果检索。} 使用原论文题名、arXiv 编号、猜想编号、原表编号、\(2\times3\) 与 \(8\times3m\) 的不同写法、整除条件、数列前缀，以及 \enit{defect quasipolynomial}、\enit{fourfold vertices} 等查找。另对 2024 年至截止日的预印本及公开页面作时间限定检索。检查了 arXiv 全文检索结果中的原文匹配、期刊主页和 OEIS 相近序列。
+
+\textbf{按不同语言与等价描述检索。} 采用中文“矩形砖、四角不能相交、宽 8”、日文“敷き詰め、四隅、数え上げ”、法文“pavage、quatre coins、largeur 8”、也查了德文“vier Ecken”和“Rechteckparkett”。有结果返回英文原文、传统榻榻米铺法或多米诺砖模型，未定位到能给出本题证明的文献。
+
+\textbf{核查边界。} 公开搜索结果可能遗漏未索引稿件、私人通信或其他术语下的工作。OpenAlex、Semantic Scholar 的引文接口及 ADS 的引文页面未能返回可核对的完整前向引文链。按题名、作者、已引文献和原始 PDF 的补查已记录。此次未取得完整的 MathSciNet 或 zbMATH 前向引文清单。
+
+\section{可归属的成果}
+原猜想、公式（50）和表 51 的样本归 Mathar。无约束总数同样归前作。本文推导四种边界的强迫接续和全部可停止长度，给出对称类推论，并构造按四砖交点数加权的七状态转移。对任意固定 \(t\)，十二个余数类的次数都恰为 \(t\)。论文和本报告均未将有限核查视为数学证明。可重放的查询、主要命中网址及排除理由见完整研究包的 \texttt{records/} 目录。
+\end{document}

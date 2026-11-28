@@ -1,0 +1,29 @@
+import MatharLean
+
+#print axioms Mathar.geometryEquiv
+#print axioms Mathar.tatamiEquiv
+#print axioms Mathar.meeting_iff_four_corners
+#print axioms Mathar.next_iff
+#print axioms Mathar.seedEquiv
+#print axioms Mathar.mathar_count
+#print axioms Mathar.mathar_compressed
+#print axioms Mathar.period_minimal
+#print axioms Mathar.mathar_generating_function
+#print axioms Mathar.allPathsEquiv
+#print axioms Mathar.meetingCount_path
+#print axioms Mathar.marked_ways
+#print axioms Mathar.highest_positive
+#print axioms Mathar.physical_newton
+#print axioms Mathar.residue_degree
+#print axioms Mathar.fixed_meetings
+#print axioms Mathar.seven_transfer
+#print axioms Mathar.boardWeight_coeff
+#print axioms Mathar.left_inverse
+#print axioms Mathar.right_inverse
+#print axioms Mathar.markedSeries_coeff
+#print axioms Mathar.bivariate_inverse_formula
+#print axioms Mathar.Special.unrestricted_series
+#print axioms Mathar.Special.one_meeting_series
+#print axioms Mathar.Symmetry.mirrorBand_geometry
+#print axioms Mathar.Symmetry.equivalent_iff
+#print axioms Mathar.Symmetry.symmetry_count
